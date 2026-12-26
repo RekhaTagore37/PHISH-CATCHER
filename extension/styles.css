@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --surface: #f3f3f7; --line: #e4e5ed; --ink: #0c0d16; --muted: #646a80;
+  --primary: #5b4cf0; --primary-ink: #fff;
+  --good: #0ca30c; --warning: #fab219; --serious: #ec835a; --critical: #d03b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0e1018; --surface: #141622; --line: #23263a; --ink: #eceef5; --muted: #888ea4; --primary: #8b7fff; --primary-ink: #0c0a20; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.logo { width: 24px; height: 24px; border-radius: 7px; background: var(--primary); display: grid; place-items: center; color: var(--primary-ink); }
+.muted { color: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.btn { appearance: none; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 10px;
+  padding: 8px 12px; font: inherit; font-weight: 600; cursor: pointer; transition: transform .15s, background .15s; }
+.btn:hover { background: var(--surface); }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
+.btn-primary:hover { background: var(--primary); filter: brightness(1.08); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 600; border: 1px solid var(--line); }
+.dot { width: 8px; height: 8px; border-radius: 50%; }
+.field { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; }
+label { font-size: 13px; font-weight: 600; }
+input[type=text], input[type=url], input[type=password], select {
+  font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; }
+.status { margin-top: 12px; font-size: 13px; }
+.status.ok { color: var(--good); }
+.status.err { color: var(--critical); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
