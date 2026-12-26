@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PhishCatcher
 
 **Real-time intelligent phishing detection & browser protection** - Batch D2 major project
@@ -281,3 +282,6 @@ updating & retraining, adversarial testing, AUC + latency metrics, SQLite.
 - Adversarial training with the variants produced by the robustness tester.
 - Retraining on a modern labelled dataset to remove the HTTPS-era drift instead of correcting for it.
 - Task queue (Celery/RQ) and PostgreSQL for multi-process deployments.
+=======
+# PHISH-CATCHER
+>>>>>>> 8f79f2584c9ebc840944db91b8d075c2833de375
